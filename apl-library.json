@@ -1,20 +1,20 @@
 {
-  "name": "randomname",
-  "package": "randomname",
-  "version": "1.0.0",
-  "title": "مكتبة randomname — مكتبة randomname للغة APL للغة APL",
-  "description": "مكتبة randomname للغة APL. كلمات عربية للغة APL تلف حزمة randomname.",
-  "entry": "randomname_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "randomname"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "randomname"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-randomname"
+ "name": "randomname",
+ "package": "randomname",
+ "version": "1.0.0",
+ "title": "مكتبة randomname للغة APL",
+ "description": "مكتبة randomname للغة APL. كلمات عربية للغة APL تلف حزمة randomname.",
+ "entry": "randomname_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "randomname"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "randomname"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-randomname"
 }
